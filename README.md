@@ -1,91 +1,58 @@
-\# Task 2 - Exploratory Data Analysis (EDA)
+Task 2 - Exploratory Data Analysis (EDA)
+AI & ML Internship - Elevate Labs
+Author: R. Dipika Reddy
 
-
-
-\## AI \& ML Internship - Elevate Labs
-
-
-
-\*\*Author:\*\* R. Dipika Reddy
-
-
-
-\## Objective
-
-
-
+Objective
 To understand the Titanic dataset using descriptive statistics and data visualization, identify patterns, trends, anomalies and relationships between passenger characteristics and survival outcomes.
 
-
-
-\## Dataset
-
-
-
-\[Titanic Dataset - Kaggle](https://www.kaggle.com/datasets/yasserh/titanic-dataset)
-
-
+Dataset
+Titanic Dataset - Kaggle
 
 The dataset contains 891 passenger records and 12 columns.
 
+Tools and Technologies
+Python
 
+Jupyter Notebook
 
-\## Tools and Technologies
+Pandas
 
+NumPy
 
+Matplotlib
 
-\- Python
+Seaborn
 
-\- Jupyter Notebook
+Plotly
 
-\- Pandas
+Implementation
+Dataset loading and initial exploration.
 
-\- NumPy
+Descriptive statistical analysis.
 
-\- Matplotlib
+Missing value and duplicate record analysis.
 
-\- Seaborn
+Univariate analysis using histograms and boxplots.
 
-\- Plotly
+Skewness and outlier analysis.
 
+Categorical feature analysis.
 
+Bivariate survival analysis.
 
-\## Implementation
+Multivariate analysis.
 
+Family size feature analysis.
 
+Pairplot and correlation analysis.
 
-1\. Dataset loading and initial exploration.
+Multicollinearity analysis.
 
-2\. Descriptive statistical analysis.
+Interactive visualization using Plotly.
 
-3\. Missing value and duplicate record analysis.
+Pattern identification and feature-level inferences.
 
-4\. Univariate analysis using histograms and boxplots.
-
-5\. Skewness and outlier analysis.
-
-6\. Categorical feature analysis.
-
-7\. Bivariate survival analysis.
-
-8\. Multivariate analysis.
-
-9\. Family size feature analysis.
-
-10\. Pairplot and correlation analysis.
-
-11\. Multicollinearity analysis.
-
-12\. Interactive visualization using Plotly.
-
-13\. Pattern identification and feature-level inferences.
-
-
-
-\## Key Findings
-
-
-
+Key Findings
 | Metric | Result |
 
 |---|---:|
@@ -114,189 +81,85 @@ The dataset contains 891 passenger records and 12 columns.
 
 | Duplicate records | 0 |
 
-
-
 Gender and passenger class show important associations with survival. Fare is highly positively skewed, and several numerical features contain potential outliers.
 
+Visualizations
+Missing Value Analysis
+Missing Values
 
+Numerical Feature Distributions
+Histograms
 
-\## Visualizations
+Boxplot Analysis
+Boxplots
 
+Skewness Analysis
+Skewness
 
+Categorical Feature Distributions
+Categorical Features
 
-\### Missing Value Analysis
+Survival Distribution
+Survival Distribution
 
+Survival by Gender
+Gender Analysis
 
+Survival by Passenger Class
+Class Analysis
 
-!\[Missing Values](screenshots/missing\_values.png)
+Survival by Age Group
+Age Analysis
 
+Family Size Analysis
+Family Size
 
+Gender and Passenger Class
+Gender and Class
 
-\### Numerical Feature Distributions
+Pairplot Analysis
+Pairplot
 
+Correlation Heatmap
+Correlation
 
+Interactive Visualizations
+Interactive Age vs Fare Analysis
 
-!\[Histograms](screenshots/numerical\_histograms.png)
-
-
-
-\### Boxplot Analysis
-
-
-
-!\[Boxplots](screenshots/numerical\_boxplots.png)
-
-
-
-\### Skewness Analysis
-
-
-
-!\[Skewness](screenshots/skewness\_analysis.png)
-
-
-
-\### Categorical Feature Distributions
-
-
-
-!\[Categorical Features](screenshots/categorical\_distributions.png)
-
-
-
-\### Survival Distribution
-
-
-
-!\[Survival Distribution](screenshots/survival\_distribution.png)
-
-
-
-\### Survival by Gender
-
-
-
-!\[Gender Analysis](screenshots/survival\_by\_gender.png)
-
-
-
-\### Survival by Passenger Class
-
-
-
-!\[Class Analysis](screenshots/survival\_by\_class.png)
-
-
-
-\### Survival by Age Group
-
-
-
-!\[Age Analysis](screenshots/survival\_by\_age\_group.png)
-
-
-
-\### Family Size Analysis
-
-
-
-!\[Family Size](screenshots/family\_size\_survival.png)
-
-
-
-\### Gender and Passenger Class
-
-
-
-!\[Gender and Class](screenshots/gender\_class\_survival.png)
-
-
-
-\### Pairplot Analysis
-
-
-
-!\[Pairplot](screenshots/pairplot\_analysis.png)
-
-
-
-\### Correlation Heatmap
-
-
-
-!\[Correlation](screenshots/correlation\_heatmap.png)
-
-
-
-\## Interactive Visualizations
-
-
-
-\- \[Interactive Age vs Fare Analysis](screenshots/interactive\_age\_fare.html)
-
-\- \[Interactive Survival Analysis](screenshots/interactive\_survival\_analysis.html)
-
-
+Interactive Survival Analysis
 
 Download the HTML files and open them in a web browser to interact with the visualizations.
 
+How to Run
+Clone or download the repository.
 
+Install the required dependencies:
 
-\## How to Run
+pip install -r requirements.txt
 
+Launch Jupyter Notebook:
+jupyter notebook
 
+Open EDA.ipynb.
 
-1\. Clone or download the repository.
+Run all notebook cells.
 
-2\. Install the required dependencies:
+Learning Outcomes
+Descriptive statistical analysis.
 
+Understanding data distributions.
 
+Missing value and anomaly identification.
 
-&#x20;  `pip install -r requirements.txt`
+Univariate, bivariate and multivariate analysis.
 
+Correlation and multicollinearity analysis.
 
+Interactive data visualization.
 
-3\. Launch Jupyter Notebook:
+Pattern recognition and feature-level interpretation.
 
-
-
-&#x20;  `jupyter notebook`
-
-
-
-4\. Open `EDA.ipynb`.
-
-5\. Run all notebook cells.
-
-
-
-\## Learning Outcomes
-
-
-
-\- Descriptive statistical analysis.
-
-\- Understanding data distributions.
-
-\- Missing value and anomaly identification.
-
-\- Univariate, bivariate and multivariate analysis.
-
-\- Correlation and multicollinearity analysis.
-
-\- Interactive data visualization.
-
-\- Pattern recognition and feature-level interpretation.
-
-
-
-\## Conclusion
-
-
-
+Conclusion
 Exploratory Data Analysis was successfully performed on the Titanic dataset using statistical techniques and visualizations.
 
-
-
 The analysis identified meaningful patterns and relationships associated with passenger survival. The original dataset was preserved to retain its characteristics, and the findings provide a foundation for future preprocessing, feature engineering and machine learning applications.
-
